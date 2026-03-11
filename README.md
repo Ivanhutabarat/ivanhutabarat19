@@ -1,5 +1,3 @@
-
-
 # 👋 Hi, I'm Ivan Hutabarat!  
 <img src="https://i.imgur.com/gOUibWg.gif" alt="Hello" width="400"/>
 
@@ -14,10 +12,12 @@
 </p>
 
 ---
+[![Python Package using Conda](https://github.com/Ivanhutabarat/GeoStream-Automata-/actions/workflows/python-package-conda.yml/badge.svg)](https://github.com/Ivanhutabarat/GeoStream-Automata-/actions/workflows/python-package-conda.yml)
 
 # 🚀 TitanCore Chamber v2 (2025)
 
 A cinematic machine forged for AI, simulation, and artistic workflows — where power meets identity. With dual flagship GPUs, precision cooling through hardline acrylic tubing, and a storage array exceeding 70TB, TitanCore is more than a system: it’s a sanctuary of speed, silence, and soul.
+
 
 ---
 
@@ -57,6 +57,7 @@ A cinematic machine forged for AI, simulation, and artistic workflows — where 
 
 
 ---
+
 ## 🧠 System Memory (RAM)
 
 > **Total Memory:** 256GB DDR5 (Quad-Channel Configuration)
@@ -255,7 +256,6 @@ _A daily injection of code, combat, and cinematic energy — electrified in lumi
 ## 🧠 Use Case
 
 - 🎮 4K Ultra Gaming (Warzone, Cyberpunk, Starfield)
-- 🌍 Simulasi Geofisika (MATLAB, COMSOL, Petrel)
 - 🎥 Video Editing & AI Art Generation
 - 🧪 Local AI Inference & Prompt Engineering
 - 🧰 Terminal-style GitHub Branding
@@ -264,13 +264,6 @@ _A daily injection of code, combat, and cinematic energy — electrified in lumi
 
 > _“This machine doesn’t just run code. It runs imagination.”_  
 > — Ivan Hutabarat 
-
-## 🧭 Why I Code
-
-I code not just to build, but to understand.  
-To connect logic with the earth beneath us.  
-To turn raw data into stories, and silence into signals.  
-Imagination is my compass. Code is my language. Creativity is my fuel.
 
 ---
 
@@ -284,11 +277,6 @@ Imagination is my compass. Code is my language. Creativity is my fuel.
 
 ---
 
-## 🌌 I’m Not Just Code
-
-- 🎮 Gamer by night: *Racing Master*, *Clash of Clans*, and *PUBG* - 📷 AI art explorer with a love for visual storytelling  
-- 🧭 Curious about how the earth breathes and how data speaks  
-- 😄 Still figuring things out—and that’s okay
 ## 🔗 Connect with Me
 
 [![WhatsApp Owner](https://img.shields.io/badge/WhatsApp%20Owner-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285260245100)  
@@ -301,27 +289,42 @@ Imagination is my compass. Code is my language. Creativity is my fuel.
 [![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/ivan_hutabarat)  
 [![LINE](https://img.shields.io/badge/LINE-00C300?style=for-the-badge&logo=line&logoColor=white)](https://line.me/ti/p/~ivan_hutabarat)  
 [![YouTube](https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Ivanhutabarat)  
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ivanhutabarat)  
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ivanhutabarat) 
 
 ---
 
-## 📊 GitHub Stats & Activity
+### 📡 Current System Status
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=Ivanhutabarat&theme=radical&no-frame=true)
+![Focus](https://img.shields.io/badge/Focus-Geophysics_Data_Analysis-00F7FF?style=for-the-badge&logo=python&logoColor=white)
+![Learning](https://img.shields.io/badge/Learning-Machine_Learning_in_Geoscience-8A2BE2?style=for-the-badge&logo=google-scholar&logoColor=white)
+![Bot Status](https://img.shields.io/badge/WhatsApp_Bot-Online_%26_Active-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Availability](https://img.shields.io/badge/Availability-Open_to_Collaborate-orange?style=for-the-badge&logo=github)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ivanhutabarat&show_icons=true&theme=radical)
+---
+ 
+## 📊 GitHub System Analytics
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ivanhutabarat&layout=compact&theme=radical)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ivanhutabarat&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats 1" /><img src="https://github-readme-stats.vercel.app/api?username=zeeoneofficial&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Stats 2" />
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ivanhutabarat&color=red) 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ivanhutabarat&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
+![Profile Views](https://komarev.com/ghpvc/?username=yourusername&color=red)
+
+### 📈 System Contribution Activity
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Ivanhutabarat&theme=radical&area=true&hide_border=true)
 
 ---
 
-##🔥🔥fatured Projects
+## 🚀 Repo Stats & Showcase
 
-[![WhatsApp Bot Project](https://github-readme-stats.vercel.app/api/pin/?username=Ivanhutabarat&repo=WaBot&theme=cobalt)](https://github.com/Ivanhutabarat/WaBot)  
-[![Geophysics Analysis](https://github-readme-stats.vercel.app/api/pin/?username=Ivanhutabarat&repo=Geophysics-Data&theme=cobalt)](https://github.com/Ivanhutabarat/Geophysics-Data)  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ivanhutabarat&repo=GeoStream-Automata-&theme=tokyonight" alt="GeoStream Automata Pin" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ivanhutabarat&repo=n8n-whatsapp-geophysics&theme=tokyonight" alt="n8n Geophysics Pin" />
+</p>
 
 ---
 
@@ -331,9 +334,9 @@ Imagination is my compass. Code is my language. Creativity is my fuel.
 bash
 > syncing Ivanhutabarat/repos --public --attach=badges/language
 
-
 | Repository                                              | Description                                                                                          | Language      |
 |----------------------------------------------------------|------------------------------------------------------------------------------------------------------|----------------|
+| [`GeoStream-Automata-`](https://github.com/Ivanhutabarat/GeoStream-Automata-) | 🛰️ Advanced automation for Geophysical data processing & visualization (SBA & Schlumberger) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | [`n8n-whatsapp-geophysics`](https://github.com/Ivanhutabarat/n8n-whatsapp-geophysics) | Automasi WhatsApp + analisis data geofisika pakai n8n                                                | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | [`Ivanhutabarat`](https://github.com/Ivanhutabarat/Ivanhutabarat) | GitHub profile config + visual identity                                                              | ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) |
 | [`Geophysics-visualization`](https://github.com/Ivanhutabarat/Geophysics-visualization) | Visualisasi data geofisika menggunakan Python dan Matplotlib                                         | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
@@ -344,25 +347,26 @@ bash
 | [`geophysics-data-visualization`](https://github.com/Ivanhutabarat/geophysics-data-visualization) | Visualisasi + analisis data geofisika berbasis Python                                                | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | [`whatsapp-bot-starter`](https://github.com/Ivanhutabarat/whatsapp-bot-starter) | Starter kit WhatsApp bot ringan & modular menggunakan JavaScript                                     | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
+
 > _From geoscience to automation, everything is built with love and logic._ 💻🌍
 
 ---
 
 ## 📈 Financial Operations Center (FOC)
 
-![Vault](https://img.shields.io/badge/Vault-Bibit_Invest-21A366?style=flat-square&logo=android)
-![Radar](https://img.shields.io/badge/Radar-Stockbit_Pro-121212?style=flat-square&logo=apple)
-![Node A](https://img.shields.io/badge/Execution_Node_A-Mirae_Asset_Sekuritas-F58220?style=flat-square&logo=activity)
-![Node B](https://img.shields.io/badge/Execution_Node_B-BCA_Sekuritas-005EB8?style=flat-square&logo=chase)
-![Node C](https://img.shields.io/badge/Execution_Node_C-Spot_Sekuritas-FF0000?style=flat-square&logo=target)
-
+![Vault](https://img.shields.io/badge/Vault-Bibit_Invest-21A366?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Radar](https://img.shields.io/badge/Radar-Stockbit_Pro-121212?style=for-the-badge&logo=tradingview&logoColor=white)
+![Binance](https://img.shields.io/badge/Exchange-Binance-F3BA2F?style=for-the-badge&logo=binance&logoColor=black)
+![MT5](https://img.shields.io/badge/Platform-MetaTrader_5-0059B2?style=for-the-badge&logo=metatrader5&logoColor=white)
+![MIFX](https://img.shields.io/badge/Broker-MIFX-000000?style=for-the-badge&logo=target&logoColor=red)
 
 ---
+
 ## 🧠 Strategy & Allocation Logic
 
 > **Core Protocol:** High-Frequency Scalping (Active) + Asset Compounding (Passive)
 
-![Strategy](https://img.shields.io/badge/Method-Tape_Reading_%2B_Scalping-FFD700?style=flat-square&logo=tradingview)
+![Method](https://img.shields.io/badge/Method-Tape_Reading_%2B_Scalping-FFD700?style=flat-square&logo=chart-dot)
 ![Timeframe](https://img.shields.io/badge/Timeframe-Intraday_%2F_Swing-00BFFF?style=flat-square)
 ![Risk](https://img.shields.io/badge/Risk_Profile-Aggressive_Growth-FF0000?style=flat-square)
 ![Target](https://img.shields.io/badge/Objective-Financial_Autonomy-32CD32?style=flat-square)
@@ -372,17 +376,17 @@ bash
 ## 📊 Execution Node Architecture
 
 **⚡ High-Speed Scalping Engines (Hot Money)**
-![Mirae](https://img.shields.io/badge/Primary_Engine-Mirae_Asset_Sekuritas-F58220?style=flat-square&logo=activity)
-![Spot](https://img.shields.io/badge/Secondary_Engine-Spot_Sekuritas-FF0000?style=flat-square&logo=target)
+![Mirae](https://img.shields.io/badge/Primary_Engine-Mirae_Asset_Sekuritas-F58220?style=for-the-badge&logo=lightning&logoColor=white)
+![Spot](https://img.shields.io/badge/Secondary_Engine-Spot_Sekuritas-FF0000?style=for-the-badge&logo=activity&logoColor=white)
+![MIFX](https://img.shields.io/badge/FX_Engine-MIFX_Pro-000000?style=for-the-badge&logo=currency-exchange&logoColor=gold)
 
 **📦 Asset Vaults (Cold Storage & Blue Chips)**
-![Bibit](https://img.shields.io/badge/Mutual_Funds-Bibit_Invest-21A366?style=flat-square&logo=android)
-![BCA](https://img.shields.io/badge/Blue_Chips-BCA_Sekuritas-005EB8?style=flat-square&logo=bankofamerica)
+![SafePal](https://img.shields.io/badge/Cold_Wallet-SafePal_S1-000000?style=for-the-badge&logo=keepkey&logoColor=white)
+![Binance](https://img.shields.io/badge/Crypto_Vault-Binance_Global-F3BA2F?style=for-the-badge&logo=binance&logoColor=black)
+![BlueChip](https://img.shields.io/badge/Stocks-Saham_Blue_Chip-005EB8?style=for-the-badge&logo=bank&logoColor=white)
+![Bibit](https://img.shields.io/badge/Mutual_Funds-Bibit_Invest-21A366?style=for-the-badge&logo=leaf&logoColor=white)
 
-> **📡 Market Radar Summary:**
-> * **Surveillance Node:** Stockbit Pro (Realtime Orderbook & Stream)
-> * **Analysis Mode:** Bandarmology & Technical Flow
-> * **Ecosystem Goal:** Funding TitanCore Upgrades & Future Estate
+> *🛡️ System Security: High-value assets are secured via Air-Gapped Cold Storage Protocol (SafePal S1).*
 
 
 ---
